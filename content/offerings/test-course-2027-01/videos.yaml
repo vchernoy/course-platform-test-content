@@ -1,9 +1,11 @@
-# Placeholder recordings (public sample Vimeo id). Real recordings will use Cloudflare Stream signed URLs (course-platform #14).
+# Lesson 1 uses a real Bunny Stream test video (library 824856, owned by customer vchernoy in
+# course-platform's config/sources.yaml), so the platform signs it. Lessons 2-3 stay placeholders.
 videos:
   lesson-1-recording:
-    provider: vimeo
-    videoId: "76979871"
-    title: "Lesson 1 recording (placeholder)"
+    provider: bunny
+    libraryId: "824856"
+    videoId: "c5bf84e8-81ee-4183-9db4-bc65e2fbdf26"
+    title: "Lesson 1 recording (Bunny test video)"
   lesson-2-recording:
     provider: vimeo
     videoId: "76979871"
