@@ -1,5 +1,6 @@
 # Lesson 1 uses a real Bunny Stream test video (library 824856, owned by customer vchernoy in
 # course-platform's config/sources.yaml), so the platform signs it. Lessons 2-3 stay placeholders.
+# offering.yaml links each live lesson to its recording via modules[].video (shown on its first page).
 videos:
   lesson-1-recording:
     provider: bunny
