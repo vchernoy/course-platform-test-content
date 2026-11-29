@@ -8,3 +8,5 @@ navigation:
     page: course
   - title: Webinar
     page: webinar
+  - title: Calculator
+    page: calculator
