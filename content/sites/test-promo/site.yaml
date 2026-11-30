@@ -1,6 +1,6 @@
 # FAKE promo site for testing public pages loaded from another repo.
 title: "TEST · Investing classes"
-visibility: public
+visibility: unlisted   # test content: listed only for editors
 navigation:
   - title: Home
     page: index
